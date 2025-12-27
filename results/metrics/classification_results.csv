@@ -1,0 +1,6 @@
+Model,Accuracy_Train,Accuracy_Test,Precision,Recall,F1_Score,ROC_AUC
+KNN,0.9618,0.9373,0.6018,0.522,0.5591,0.92
+Logistic Regression,0.9229,0.9229,0.4787,0.1399,0.2165,0.8826
+Decision Tree,0.9238,0.9238,0,0,0,0.9409
+Random Forest,1,0.9975,0.9688,0.9993,0.9838,0.9998
+XGBoost,0.999,0.996,0.9604,0.9875,0.9738,0.9998
